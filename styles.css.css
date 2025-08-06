@@ -1,0 +1,19 @@
+/* Styles de la carte */
+#map {
+    height: 500px;
+    width: 100%;
+}
+
+/* Style pour l'en-tête */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Style du corps de la page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
